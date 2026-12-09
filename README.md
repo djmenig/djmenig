@@ -1,5 +1,5 @@
 # Hi, I'm Donald 👋  
-**Linux Systems Engineer · DevOps/SRE Focus · Systems Thinker with UI/UX Awareness**
+**Linux Systems Builder · Systems Thinker with UI/UX Awareness**
 
 I build systems with an emphasis on **clarity**, **reproducibility**, and **thoughtful design**. My engineering work spans Linux distribution development, subsystem‑level debugging, and creating reliable, maintainable environments across diverse Linux ecosystems.
 
